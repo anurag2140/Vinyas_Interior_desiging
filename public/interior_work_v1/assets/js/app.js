@@ -11,11 +11,9 @@ const CONFIG = {
   whatsapp: '919220570863',         // WhatsApp number, country code first, no + or spaces
   endpoint: '',                     // Google Apps Script / Formspree / Web3Forms URL that receives leads
   extraFields: {},                  // extra fields sent with every lead, e.g. { access_key: 'YOUR_WEB3FORMS_KEY' }
-  catalogueUrl: '',                 // e.g. 'assets/Vinyas-Signature-Ceilings-Catalogue.pdf' (leave '' to send it on WhatsApp)
+  catalogueUrl: '',                 // e.g. '/interior_work_v1/assets/Vinyas-Signature-Ceilings-Catalogue.pdf' (leave '' to send it on WhatsApp)
   ga4Id: '',                        // e.g. 'G-XXXXXXXXXX'
   metaPixelId: '',                  // Facebook / Instagram pixel id
-  adsId: '',                        // Google Ads conversion id, e.g. 'AW-123456789'
-  adsLabels: { lead: '', whatsapp: '', call: '' },  // conversion labels from Google Ads (Goals > Conversions)
   autoOpenWhatsApp: false,          // true = open WhatsApp automatically right after a lead submits
   popupDelaySec: 40                 // timed popup for phones (desktop uses exit intent)
 };
@@ -38,12 +36,9 @@ const CONFIG = {
   /* ---------- analytics (loads only if ids are set) ---------- */
   window.dataLayer = window.dataLayer || [];
   function gtag() { window.dataLayer.push(arguments); }
-  var gid = CONFIG.ga4Id || CONFIG.adsId;
-  if (gid) {
-    var g = document.createElement('script'); g.async = true; g.src = 'https://www.googletagmanager.com/gtag/js?id=' + gid; document.head.appendChild(g);
-    gtag('js', new Date());
-    if (CONFIG.ga4Id) gtag('config', CONFIG.ga4Id);
-    if (CONFIG.adsId) gtag('config', CONFIG.adsId);
+  if (CONFIG.ga4Id) {
+    var g = document.createElement('script'); g.async = true; g.src = 'https://www.googletagmanager.com/gtag/js?id=' + CONFIG.ga4Id; document.head.appendChild(g);
+    gtag('js', new Date()); gtag('config', CONFIG.ga4Id);
   }
   if (CONFIG.metaPixelId) {
     !function (f, b, e, v, n, t, s) { if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); }; if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0'; n.queue = []; t = b.createElement(e); t.async = !0; t.src = v; s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s); }(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
@@ -53,12 +48,6 @@ const CONFIG = {
     params = params || {};
     try { window.dataLayer.push({ event: name, ...params }); } catch (e) { }
     try { if (CONFIG.ga4Id) gtag('event', name, params); } catch (e) { }
-    try {
-      if (CONFIG.adsId) {
-        var lb = name === 'generate_lead' ? CONFIG.adsLabels.lead : (name === 'contact_click' ? (params.method === 'whatsapp' ? CONFIG.adsLabels.whatsapp : CONFIG.adsLabels.call) : '');
-        if (lb) gtag('event', 'conversion', { send_to: CONFIG.adsId + '/' + lb });
-      }
-    } catch (e) { }
     try { if (window.fbq) { if (name === 'generate_lead') window.fbq('track', 'Lead', params); else if (name === 'contact_click') window.fbq('track', 'Contact', params); } } catch (e) { }
   }
 
@@ -73,16 +62,12 @@ const CONFIG = {
 
   /* ---------- contact links ---------- */
   function waLink(msg) { return 'https://wa.me/' + CONFIG.whatsapp + '?text=' + encodeURIComponent(msg); }
-  var STATIC_DEFAULT = 'Hi Vinyas Interiors, I am looking for a false ceiling in Gurgaon / Delhi NCR. Please share design options and a quote.';
-  var topic = '';
-  function defaultMsg() { return 'Hi Vinyas Interiors, I am looking for ' + (topic || 'a false ceiling') + ' in Gurgaon / Delhi NCR. Please share design options and a quote.'; }
   var pageName = document.title.split('|')[0].trim();
   function wireContact() {
     $$('[data-tel]').forEach(function (a) { a.href = 'tel:' + CONFIG.phoneTel; });
     $$('[data-phone-text]').forEach(function (n) { n.textContent = CONFIG.phoneDisplay; });
     $$('[data-wa]').forEach(function (a) {
-      var m = a.getAttribute('data-wa');
-      if (!m || m === 'default' || m === STATIC_DEFAULT) m = defaultMsg();
+      var m = a.getAttribute('data-wa') || 'Hi Vinyas Interiors, I am looking for ceiling design options. Please share details.';
       a.href = waLink(m); a.target = '_blank'; a.rel = 'noopener';
     });
   }
@@ -105,7 +90,7 @@ const CONFIG = {
       (o.full ? '<div><label for="' + id + 'm">Room size, city or any detail (optional)</label><textarea id="' + id + 'm" name="message" placeholder="e.g. 3BHK in Gurgaon, living room + 2 bedrooms"></textarea></div>' : '') +
       '<input class="hp" name="company_website" tabindex="-1" autocomplete="off" aria-hidden="true">' +
       '<button class="btn btn-gold btn-block" type="submit">' + esc(o.cta || 'Get My 3D Ceiling Options') + ' ' + ic('arrow') + '</button>' +
-      '<p class="fine">' + esc(o.fine || 'By submitting you agree to be contacted on call or WhatsApp about your enquiry.') + ' <a href="#" data-privacy style="color:inherit;text-decoration:underline">Privacy policy</a></p></form>';
+      '<p class="fine">' + esc(o.fine || 'We use your number only to share ceiling designs and quotes. No spam.') + '</p></form>';
   }
   function mountForms(root) {
     $$('[data-lead]', root).forEach(function (m) {
@@ -174,7 +159,7 @@ const CONFIG = {
       interest: f.interest ? f.interest.value : '', message: f.message ? f.message.value.trim() : '',
       ceiling: form.getAttribute('data-ceiling'), quiz: form.getAttribute('data-quiz'),
       source: form.getAttribute('data-source'), page: location.href.split('#')[0], page_title: pageName,
-      submitted_at: new Date().toISOString(), brand: 'Vinyas Interiors', variant: svc
+      submitted_at: new Date().toISOString(), brand: 'Vinyas Interiors'
     }, attr);
     if (f.company_website.value) { form.parentNode.innerHTML = successHTML(lead, dark, magnet); return; } /* bot: look successful, send nothing */
     saveLocal(lead);
@@ -193,13 +178,13 @@ const CONFIG = {
     d.addEventListener('close', function () { document.documentElement.style.overflow = ''; });
     d.addEventListener('click', function (e) { if (e.target === d) closeDlg(d); });
   });
-  document.addEventListener('click', function (e) { var x = e.target.closest('[data-close]'); if (x) closeDlg(x.closest('dialog')); var pv = e.target.closest('[data-privacy]'); if (pv) { e.preventDefault(); var d = $('#dlg-privacy'); if (d) { var open = document.querySelector('dialog[open]'); if (open) closeDlg(open); openDlg(d); } } });
+  document.addEventListener('click', function (e) { var x = e.target.closest('[data-close]'); if (x) closeDlg(x.closest('dialog')); });
 
   var enq = $('#dlg-enq');
   function openEnquiry(o) {
     if (!enq) return;
     var body = $('#enq-body');
-    var img = o.img || 'assets/img/ceiling-design-look-up-1200.webp';
+    var img = o.img || '/interior_work_v1/assets/img/ceiling-design-look-up-1200.webp';
     var meta = (o.best || o.lighting || o.materials) ? '<div class="qv-meta">' + (o.best ? '<div><b>Best for</b><span>' + esc(o.best) + '</span></div>' : '') + (o.lighting ? '<div><b>Lighting</b><span>' + esc(o.lighting) + '</span></div>' : '') + (o.materials ? '<div style="grid-column:1/-1"><b>Typical materials</b><span>' + esc(o.materials) + '</span></div>' : '') + '</div>' : '';
     body.innerHTML = '<div class="qv"><div class="qv-img"><img src="' + esc(img) + '" alt="' + esc(o.alt || o.title) + '" width="1200" height="1000"></div><div class="qv-b"><span class="eyebrow">' + esc(o.kicker || 'Ceiling design') + '</span><h2 id="enq-title">' + esc(o.title) + '</h2><p class="lede" style="font-size:15px">' + esc(o.desc || 'Tell us where to send your options. We will share 2 to 3 ceiling ideas for your room in 3D.') + '</p>' + meta +
       '<div data-lead data-source="' + esc(o.source || 'enquiry') + '" data-cta="' + esc(o.cta || 'Get This Design in 3D') + '"></div>' +
@@ -322,28 +307,6 @@ const CONFIG = {
     var armed = false; setTimeout(function () { armed = true; }, 9000);
     document.addEventListener('mouseout', function (e) { if (armed && !e.relatedTarget && e.clientY <= 0 && window.matchMedia('(hover:hover)').matches) showPop(); });
     setTimeout(function () { if (window.matchMedia('(hover:none)').matches && window.scrollY > 500) showPop(); }, CONFIG.popupDelaySec * 1000);
-  }
-
-  /* ---------- Google Ads message match: /?svc=gypsum  (see SEM-KEYWORD-PLAN.md) ---------- */
-  var VARIANTS = {
-    gypsum: ['Gypsum False Ceiling Contractors', 'Gypsum false ceiling design and installation on a GI steel frame, with joints taped and finished paint-ready, for homes and offices. Send your room details for a quote.', 'a gypsum false ceiling', ''],
-    pop: ['POP False Ceiling Work & Design', 'POP false ceiling work for curves, cornices, mouldings and detailing, finished by skilled hands. Send your room details for a quote.', 'a POP false ceiling', ''],
-    stretch: ['Stretch Ceiling Installation', 'Seamless stretch ceiling installation in matte, gloss or printed film, with perimeter cove light. Send your room details for a quote.', 'a stretch ceiling', 'Kitchen / bathroom ceiling'],
-    wooden: ['Wooden False Ceiling Work', 'Wooden slat, veneer and beam ceilings with integrated linear lighting. Send your room details for a quote.', 'a wooden false ceiling', ''],
-    cove: ['Cove Lighting False Ceiling Design', 'Peripheral cove, tray and layered false ceilings with concealed LED lighting. Send your room details for a quote.', 'a cove lighting false ceiling', ''],
-    living: ['Living Room False Ceiling Design', 'Cove, floating island, curved and wooden slat false ceilings for living rooms. See 3D options for your room and get a quote.', 'a living room false ceiling', 'Living room ceiling'],
-    bedroom: ['Bedroom False Ceiling Design', 'Tray, cove and classic moulding false ceilings for bedrooms. See 3D options for your room and get a quote.', 'a bedroom false ceiling', 'Bedroom ceiling'],
-    kitchen: ['Kitchen False Ceiling Work', 'Moisture-resistant false ceilings for kitchens: flat linear profiles and stretch ceilings. Get a quote for your kitchen.', 'a kitchen false ceiling', 'Kitchen / bathroom ceiling'],
-    pooja: ['Pooja Room Ceiling Design', 'Dome, jaali and backlit ceilings for pooja rooms, planned with the right lighting. Get a quote for your pooja room.', 'a pooja room ceiling', 'Dining, pooja or hall ceiling'],
-    office: ['Office False Ceiling Contractors', 'Grid, cassette, baffle and wooden false ceilings for offices, clinics and shops, with lighting and AC planned in. Get a quote.', 'an office false ceiling', 'Office / retail ceiling'],
-    cost: ['False Ceiling Cost & Quote', 'Share your room size and ceiling idea. We measure, show 3D options and give an itemised quote, so you see exactly what you pay for.', 'a false ceiling quote', '']
-  };
-  var svc = (new URLSearchParams(location.search).get('svc') || '').toLowerCase();
-  var vr = VARIANTS[svc];
-  if (vr) {
-    var h1 = $('#h1-main'), sb = $('#hero-sub'); if (h1) h1.textContent = vr[0]; if (sb) sb.textContent = vr[1]; topic = vr[2];
-    var hf = $('#hero-form [data-lead]'); if (hf && vr[3]) hf.setAttribute('data-interest', vr[3]);
-    document.title = vr[0] + ' in Gurgaon & Delhi NCR | Get a Quote';
   }
 
   /* ---------- init ---------- */

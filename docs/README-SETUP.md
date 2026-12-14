@@ -1,15 +1,15 @@
 # Vinyas Interiors - lead collector website
 
-Files: `index.html` (the one page), `SEM-KEYWORD-PLAN.md` (Google Ads plan), `assets/`, `robots.txt`, `sitemap.xml`, `backend/google-apps-script.gs`.
-Upload the whole folder to any static host (Netlify, Vercel, Cloudflare Pages, Hostinger, GoDaddy cPanel).
+Layout: `public/interior_work_v2/` (one-page site, the ad and SEO page), `public/interior_work_v1/` (original two-page design, not indexed by Google), `public/robots.txt`, `public/sitemap.xml`, `docs/SEM-KEYWORD-PLAN.md` (Google Ads plan), `backend/google-apps-script.gs`.
+Only the `public/` folder is served by Vercel (see `vercel.json`). Live URLs: `https://vinyasinterior.com/interior_work_v1/` and `https://vinyasinterior.com/interior_work_v2/`.
 
 ## 1. Replace the placeholders (5 minutes)
-Run once in this folder (edit the values first). Works on Mac/Linux; on Windows use find-and-replace in any editor:
+Run once inside the `public/` folder (edit the values first; the WhatsApp number and the domain are already set). Works on Mac/Linux; on Windows use find-and-replace in any editor:
 
-    sed -i 's#+91 00000 00000#+91 98XXX XXXXX#g; s#+910000000000#+9198XXXXXXXX#g; s#910000000000#9198XXXXXXXX#g; s#hello@yourdomain.com#you@yourbiz.com#g; s#www.yourdomain.com#www.yourrealdomain.com#g; s#instagram.com/yourhandle#instagram.com/yourrealhandle#g' index.html sitemap.xml robots.txt assets/js/app.js
+    find . -type f \( -name '*.html' -o -name '*.js' \) -exec sed -i 's#+91 00000 00000#+91 98XXX XXXXX#g; s#+910000000000#+9198XXXXXXXX#g; s#hello@yourdomain.com#you@yourbiz.com#g; s#instagram.com/yourhandle#instagram.com/yourrealhandle#g' {} +
 
 ## 2. Make leads land in your Google Sheet + email
-Follow the steps at the top of `backend/google-apps-script.gs`, then paste the URL into `CONFIG.endpoint` in `assets/js/app.js`.
+Follow the steps at the top of `backend/google-apps-script.gs`, then paste the URL into `CONFIG.endpoint` in `public/interior_work_v2/assets/js/app.js` (and in the v1 copy if you advertise v1).
 Even without it, every lead ends on WhatsApp in one tap (the thank-you button) and is backed up in the visitor's browser.
 Also in CONFIG: `ga4Id`, `adsId` + `adsLabels` (Google Ads conversions), `metaPixelId`, `catalogueUrl` (see note), `autoOpenWhatsApp`.
 
@@ -25,7 +25,7 @@ Buying-intent keywords in the title, H1 and every H2 (false ceiling contractor, 
 3. Replace design-reference images with photos of real completed projects as you get them (Google and customers trust them more). Add real reviews; only mark up reviews that are genuine.
 4. Get listings/backlinks (Justdial, Sulekha, IndiaMART, Houzz, local directories) with identical name/phone.
 5. Check the 'Areas we serve' list (Gurgaon, Delhi, Noida, Greater Noida, Faridabad, Ghaziabad) and delete any city you do not serve.
-6. Run Google Ads using `SEM-KEYWORD-PLAN.md`. Use `/?svc=gypsum` style links so each ad group lands on a matching headline. UTM, gclid and the variant are saved with each lead.
+6. Run Google Ads using `SEM-KEYWORD-PLAN.md`. Use `/interior_work_v2/?svc=gypsum` style links so each ad group lands on a matching headline. UTM, gclid and the variant are saved with each lead.
 7. Replace the privacy policy text with your own if you have one (the included text is a plain template, not legal advice).
 
 ## Notes

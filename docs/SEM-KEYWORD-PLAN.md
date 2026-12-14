@@ -3,21 +3,21 @@
 A starting plan for the single page. Check volumes and competition in Google Keyword Planner before spending; do not assume there is no competition.
 
 ## 1. One page, many ad groups (message match = better Quality Score)
-The page headline, intro, form and WhatsApp message change to match the ad group when you add `?svc=` to the ad's final URL. Search engines still see one page (the canonical tag points to the home URL).
+The page headline, intro, form and WhatsApp message change to match the ad group when you add `?svc=` to the ad's final URL. Search engines still see one page (the canonical tag points to the clean page URL).
 
 | Ad group | Final URL | Headline the visitor sees |
 |---|---|---|
-| Core: contractor / quote / cost | `https://www.yourdomain.com/` or `/?svc=cost` | False Ceiling Contractors & Designers / False Ceiling Cost & Quote |
-| Gypsum | `/?svc=gypsum` | Gypsum False Ceiling Contractors |
-| POP | `/?svc=pop` | POP False Ceiling Work & Design |
-| Stretch | `/?svc=stretch` | Stretch Ceiling Installation |
-| Wooden | `/?svc=wooden` | Wooden False Ceiling Work |
-| Cove / LED lighting | `/?svc=cove` | Cove Lighting False Ceiling Design |
-| Living room | `/?svc=living` | Living Room False Ceiling Design |
-| Bedroom | `/?svc=bedroom` | Bedroom False Ceiling Design |
-| Kitchen | `/?svc=kitchen` | Kitchen False Ceiling Work |
-| Pooja room | `/?svc=pooja` | Pooja Room Ceiling Design |
-| Office / clinic / shop | `/?svc=office` | Office False Ceiling Contractors |
+| Core: contractor / quote / cost | `https://vinyasinterior.com/interior_work_v2/` or `/interior_work_v2/?svc=cost` | False Ceiling Contractors & Designers / False Ceiling Cost & Quote |
+| Gypsum | `/interior_work_v2/?svc=gypsum` | Gypsum False Ceiling Contractors |
+| POP | `/interior_work_v2/?svc=pop` | POP False Ceiling Work & Design |
+| Stretch | `/interior_work_v2/?svc=stretch` | Stretch Ceiling Installation |
+| Wooden | `/interior_work_v2/?svc=wooden` | Wooden False Ceiling Work |
+| Cove / LED lighting | `/interior_work_v2/?svc=cove` | Cove Lighting False Ceiling Design |
+| Living room | `/interior_work_v2/?svc=living` | Living Room False Ceiling Design |
+| Bedroom | `/interior_work_v2/?svc=bedroom` | Bedroom False Ceiling Design |
+| Kitchen | `/interior_work_v2/?svc=kitchen` | Kitchen False Ceiling Work |
+| Pooja room | `/interior_work_v2/?svc=pooja` | Pooja Room Ceiling Design |
+| Office / clinic / shop | `/interior_work_v2/?svc=office` | Office False Ceiling Contractors |
 
 Use Google Ads auto-tagging (gclid) and add `utm_term={keyword}` to the URL suffix. The page stores gclid, UTM and the variant with every lead, so you know which keyword produced each enquiry.
 

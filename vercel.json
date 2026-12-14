@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "outputDirectory": "public",
+  "redirects": [
+    { "source": "/", "destination": "/interior_work_v2/", "statusCode": 307 }
+  ]
+}
