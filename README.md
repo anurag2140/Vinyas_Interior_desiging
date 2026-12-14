@@ -5,12 +5,12 @@ Lead-generation websites for Vinyas Interiors (false ceiling work in Gurgaon and
 | URL | Folder | What it is |
 |---|---|---|
 | `/interior_work_v1/` | `public/interior_work_v1` | Original two-page design (home + false ceiling guide). Set to noindex. |
-| `/interior_work_v2/` | `public/interior_work_v2` | One-page site built for Google Ads and SEO. This is the indexed page. |
+| `/` and `/interior_work_v2/` | `public/interior_work_v2` | One-page site built for Google Ads and SEO. This is the indexed page (canonical is the root). |
 
 Legal pages (shared by both, noindex, linked from every footer and form):
 `/privacy-policy/`, `/terms-and-conditions/`, `/cookie-policy/`, `/disclaimer/` (folders in `public/`, style in `public/assets/legal.css`).
 
-The root URL `/` redirects (307) to `/interior_work_v2/`.
+The root URL `/` shows the v2 page directly (a rewrite in `vercel.json`, no redirect). v2's canonical tag points to `https://vinyasinterior.com/`, so Google treats the root as the homepage. `/interior_work_v2/` still works and is used for ad links.
 
 ## Deploy on Vercel
 Framework Preset: Other. Build Command: empty. Output Directory: `public` (already set in `vercel.json`).
