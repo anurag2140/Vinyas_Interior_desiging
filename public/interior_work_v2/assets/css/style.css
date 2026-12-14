@@ -480,6 +480,11 @@ dialog::backdrop{background:rgba(14,12,10,.78);backdrop-filter:blur(3px)}
 .hdr-phone{min-width:44px;min-height:44px;justify-content:center}
 .link{min-height:44px}
 .cc .link,.wk .link,.room .link{padding-top:0}
-.fine a[data-privacy]{display:inline-block;padding:12px 6px;margin:-12px -6px}
 @media (max-width:860px){.ftr a{display:flex;align-items:center;min-height:44px;padding:0}}
 .cc .link{text-align:left}
+
+/* Legal links */
+.ftr-legal{display:flex;flex-wrap:wrap;gap:0 24px;margin-top:26px;padding-top:12px;border-top:1px solid #2a2623;font-size:13px}
+.ftr-legal a{padding:8px 0}
+.fine a[href="/privacy-policy/"]{display:inline-block;padding:12px 6px;margin:-12px -6px}
+@media (max-width:860px){.ftr-legal a{min-height:44px;display:flex;align-items:center;padding:0}}

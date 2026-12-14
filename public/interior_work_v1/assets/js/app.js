@@ -90,7 +90,7 @@ const CONFIG = {
       (o.full ? '<div><label for="' + id + 'm">Room size, city or any detail (optional)</label><textarea id="' + id + 'm" name="message" placeholder="e.g. 3BHK in Gurgaon, living room + 2 bedrooms"></textarea></div>' : '') +
       '<input class="hp" name="company_website" tabindex="-1" autocomplete="off" aria-hidden="true">' +
       '<button class="btn btn-gold btn-block" type="submit">' + esc(o.cta || 'Get My 3D Ceiling Options') + ' ' + ic('arrow') + '</button>' +
-      '<p class="fine">' + esc(o.fine || 'We use your number only to share ceiling designs and quotes. No spam.') + '</p></form>';
+      '<p class="fine">' + esc(o.fine || 'We use your number only to share ceiling designs and quotes. No spam.') + ' ' + '<a href="/privacy-policy/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Privacy policy</a></p></form>';
   }
   function mountForms(root) {
     $$('[data-lead]', root).forEach(function (m) {

@@ -31,3 +31,10 @@ Buying-intent keywords in the title, H1 and every H2 (false ceiling contractor, 
 ## Notes
 - The catalogue PDF contains unfilled contact placeholders. Fix it, put it in `assets/`, set `CONFIG.catalogueUrl`; until then the catalogue is sent on WhatsApp.
 - Images are labelled as design references (as in your brochure). Keep that wording until you use real project photos.
+
+## 8. Legal pages (needed for Google Ads and Meta Ads)
+Pages: `/privacy-policy/`, `/terms-and-conditions/`, `/cookie-policy/`, `/disclaimer/`. Use the Privacy Policy URL in Google Ads, Meta Business and any Meta lead form: `https://vinyasinterior.com/privacy-policy/`.
+- They are templates, not legal advice. Have a lawyer check them, and add your full legal business name and registered address in the contact block of each page.
+- The contact block uses the same placeholders as the site (`+91 00000 00000`, `hello@yourdomain.com`), so the replace command in section 1 fixes them too.
+- Keep them in step with reality: the policy and cookie table list Google Analytics, Google Ads, Meta Pixel and Microsoft Clarity. If you add another tool (for example a chat widget or call tracking), add it to the policy and the cookie table first.
+- No cookie consent banner is included. Ask a lawyer whether your audience requires one.

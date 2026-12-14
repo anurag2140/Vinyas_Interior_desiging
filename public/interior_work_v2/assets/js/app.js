@@ -105,7 +105,7 @@ const CONFIG = {
       (o.full ? '<div><label for="' + id + 'm">Room size, city or any detail (optional)</label><textarea id="' + id + 'm" name="message" placeholder="e.g. 3BHK in Gurgaon, living room + 2 bedrooms"></textarea></div>' : '') +
       '<input class="hp" name="company_website" tabindex="-1" autocomplete="off" aria-hidden="true">' +
       '<button class="btn btn-gold btn-block" type="submit">' + esc(o.cta || 'Get My 3D Ceiling Options') + ' ' + ic('arrow') + '</button>' +
-      '<p class="fine">' + esc(o.fine || 'By submitting you agree to be contacted on call or WhatsApp about your enquiry.') + ' <a href="#" data-privacy style="color:inherit;text-decoration:underline">Privacy policy</a></p></form>';
+      '<p class="fine">' + esc(o.fine || 'By submitting you agree to be contacted on call or WhatsApp about your enquiry.') + ' <a href="/privacy-policy/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Privacy policy</a></p></form>';
   }
   function mountForms(root) {
     $$('[data-lead]', root).forEach(function (m) {
@@ -193,7 +193,7 @@ const CONFIG = {
     d.addEventListener('close', function () { document.documentElement.style.overflow = ''; });
     d.addEventListener('click', function (e) { if (e.target === d) closeDlg(d); });
   });
-  document.addEventListener('click', function (e) { var x = e.target.closest('[data-close]'); if (x) closeDlg(x.closest('dialog')); var pv = e.target.closest('[data-privacy]'); if (pv) { e.preventDefault(); var d = $('#dlg-privacy'); if (d) { var open = document.querySelector('dialog[open]'); if (open) closeDlg(open); openDlg(d); } } });
+  document.addEventListener('click', function (e) { var x = e.target.closest('[data-close]'); if (x) closeDlg(x.closest('dialog')); });
 
   var enq = $('#dlg-enq');
   function openEnquiry(o) {
