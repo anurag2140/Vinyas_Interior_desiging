@@ -6,8 +6,8 @@
 
 /* ----- 1. EDIT THESE (see README-SETUP.md) ------------------------------- */
 const CONFIG = {
-  phoneTel: '+910000000000',        // used by every Call button
-  phoneDisplay: '+91 00000 00000',  // shown on screen
+  phoneTel: '+919220570863',        // used by every Call button
+  phoneDisplay: '+91 92205 70863',  // shown on screen
   whatsapp: '919220570863',         // WhatsApp number, country code first, no + or spaces
   endpoint: '',                     // Google Apps Script / Formspree / Web3Forms URL that receives leads
   extraFields: {},                  // extra fields sent with every lead, e.g. { access_key: 'YOUR_WEB3FORMS_KEY' }
