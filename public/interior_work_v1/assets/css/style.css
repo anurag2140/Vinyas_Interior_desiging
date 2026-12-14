@@ -445,3 +445,12 @@ dialog::backdrop{background:rgba(14,12,10,.78);backdrop-filter:blur(3px)}
 .ftr-legal a{padding:8px 0}
 .fine a[href="/privacy-policy/"]{display:inline-block;padding:12px 6px;margin:-12px -6px}
 @media (max-width:860px){.ftr-legal a{min-height:44px;display:flex;align-items:center;padding:0}}
+
+/* Materials: 3-column grid on desktop and tablet */
+@media (min-width:641px){
+.mats{grid-template-columns:repeat(3,1fr);gap:18px}
+.mat{padding:20px 22px}
+.mat h3{font-size:1.45rem}
+.mat p{font-size:15px}
+.mat:last-child:nth-child(3n+1){grid-column:2}
+}
