@@ -4,9 +4,9 @@ Layout: `public/interior_work_v2/` (one-page site, the ad and SEO page), `public
 Only the `public/` folder is served by Vercel (see `vercel.json`). Live URLs: `https://vinyasinterior.com/interior_work_v1/` and `https://vinyasinterior.com/interior_work_v2/`.
 
 ## 1. Replace the placeholders (5 minutes)
-Run once inside the `public/` folder (edit the values first; the WhatsApp number and the domain are already set). Works on Mac/Linux; on Windows use find-and-replace in any editor:
+Run once inside the `public/` folder (edit the values first; the WhatsApp number and the domain are already set). Phone and WhatsApp numbers are never printed on the pages, only the buttons carry them, so only the Call link number (`+910000000000`) needs replacing. Works on Mac/Linux; on Windows use find-and-replace in any editor:
 
-    find . -type f \( -name '*.html' -o -name '*.js' \) -exec sed -i 's#+91 00000 00000#+91 98XXX XXXXX#g; s#+910000000000#+9198XXXXXXXX#g; s#hello@yourdomain.com#you@yourbiz.com#g; s#instagram.com/yourhandle#instagram.com/yourrealhandle#g' {} +
+    find . -type f \( -name '*.html' -o -name '*.js' \) -exec sed -i 's#+910000000000#+9198XXXXXXXX#g; s#hello@yourdomain.com#you@yourbiz.com#g; s#instagram.com/yourhandle#instagram.com/yourrealhandle#g' {} +
 
 ## 2. Make leads land in your Google Sheet + email
 Follow the steps at the top of `backend/google-apps-script.gs`, then paste the URL into `CONFIG.endpoint` in `public/interior_work_v2/assets/js/app.js` (and in the v1 copy if you advertise v1).
@@ -35,6 +35,6 @@ Buying-intent keywords in the title, H1 and every H2 (false ceiling contractor, 
 ## 8. Legal pages (needed for Google Ads and Meta Ads)
 Pages: `/privacy-policy/`, `/terms-and-conditions/`, `/cookie-policy/`, `/disclaimer/`. Use the Privacy Policy URL in Google Ads, Meta Business and any Meta lead form: `https://vinyasinterior.com/privacy-policy/`.
 - They are templates, not legal advice. Have a lawyer check them, and add your full legal business name and registered address in the contact block of each page.
-- The contact block uses the same placeholders as the site (`+91 00000 00000`, `hello@yourdomain.com`), so the replace command in section 1 fixes them too.
+- The contact block uses the same placeholders as the site (`+910000000000` behind the Call link, `hello@yourdomain.com`), so the replace command in section 1 fixes them too.
 - Keep them in step with reality: the policy and cookie table list Google Analytics, Google Ads, Meta Pixel and Microsoft Clarity. If you add another tool (for example a chat widget or call tracking), add it to the policy and the cookie table first.
 - No cookie consent banner is included. Ask a lawyer whether your audience requires one.

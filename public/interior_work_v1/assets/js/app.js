@@ -144,7 +144,7 @@ const CONFIG = {
     var sub = magnet && !CONFIG.catalogueUrl ? 'Tap below and we will send the Signature Ceilings catalogue on WhatsApp right away.' : 'Our design team will call or WhatsApp you on +91 ' + esc(l.phone) + '. For the fastest reply, tap WhatsApp below.';
     return '<div class="ok' + (dark ? ' on-dark-ok' : '') + '" role="status"><div class="tick">' + ic('check') + '</div><h3>Thank you, ' + esc(l.name.split(' ')[0]) + '!</h3><p>' + sub + '</p><div class="btns">' + cat +
       '<a class="btn btn-wa" href="' + waLink(magnet ? 'Hi Vinyas Interiors, please send me the Signature Ceilings catalogue. I am ' + l.name + ', +91 ' + l.phone + '.' : msg) + '" target="_blank" rel="noopener" data-loc="thanks">' + ic('wa', 'fill') + ' Continue on WhatsApp</a>' +
-      '<a class="btn btn-line on-light" style="' + (dark ? 'border-color:rgba(255,255,255,.5);color:#fff' : '') + '" href="tel:' + CONFIG.phoneTel + '" data-tel data-loc="thanks">' + ic('phone') + ' Call ' + esc(CONFIG.phoneDisplay) + '</a></div></div>';
+      '<a class="btn btn-line on-light" style="' + (dark ? 'border-color:rgba(255,255,255,.5);color:#fff' : '') + '" href="tel:' + CONFIG.phoneTel + '" data-tel data-loc="thanks">' + ic('phone') + ' Call us' + '</a></div></div>';
   }
   document.addEventListener('submit', function (e) {
     var form = e.target.closest('form.lf'); if (!form) return;
