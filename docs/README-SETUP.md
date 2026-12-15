@@ -4,9 +4,9 @@ Layout: `public/interior_work_v2/` (one-page site, the ad and SEO page), `public
 Only the `public/` folder is served by Vercel (see `vercel.json`). Live URLs: `https://vinyasinterior.com/interior_work_v1/` and `https://vinyasinterior.com/interior_work_v2/`.
 
 ## 1. Replace the placeholders (5 minutes)
-Run once inside the `public/` folder (edit the values first; the WhatsApp number and the domain are already set). Phone and WhatsApp numbers are never printed on the pages, only the buttons carry them, and the Call and WhatsApp buttons both use +91 9220570863. The email is set to support@vinyasinterior.com. Only the Instagram placeholder is left to replace. Works on Mac/Linux; on Windows use find-and-replace in any editor:
+Run once inside the `public/` folder (edit the values first; the WhatsApp number and the domain are already set). Phone and WhatsApp numbers are never printed on the pages, only the buttons carry them, and the Call and WhatsApp buttons both use +91 9220570863. The email is support@vinyasinterior.com and Instagram is @VinyasInteriors, so no placeholders are left. Works on Mac/Linux; on Windows use find-and-replace in any editor:
 
-    find . -type f \( -name '*.html' -o -name '*.js' \) -exec sed -i 's#instagram.com/yourhandle#instagram.com/yourrealhandle#g' {} +
+    (nothing left to replace: phone, email, domain and Instagram are all set)
 
 ## 2. Make leads land in your Google Sheet + email
 Follow the steps at the top of `backend/google-apps-script.gs`, then paste the URL into `CONFIG.endpoint` in `public/interior_work_v2/assets/js/app.js` (and in the v1 copy if you advertise v1).
