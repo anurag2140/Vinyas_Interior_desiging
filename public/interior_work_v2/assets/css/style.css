@@ -498,3 +498,6 @@ dialog::backdrop{background:rgba(14,12,10,.78);backdrop-filter:blur(3px)}
 .wk .link{font-size:15px}
 .wk:last-child:nth-child(3n+1){grid-column:2}
 }
+
+/* gallery footer: button only */
+.gal-foot{justify-content:center}
