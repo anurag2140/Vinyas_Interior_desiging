@@ -21,4 +21,5 @@ Framework Preset: Other. Build Command: empty. Output Directory: `public` (alrea
 ## Docs
 - `docs/README-SETUP.md`: placeholders, lead capture setup, SEO checklist
 - `docs/SEM-KEYWORD-PLAN.md`: Google Ads ad groups, keywords, negatives, ad copy
+- `docs/GOOGLE-ADS-CAMPAIGN-PLAN.md`: full Delhi NCR Google Ads campaign plan (campaigns, areas, keywords, ad bank, assets, image analysis). Files in `docs/google-ads/` and `docs/ad-assets/`
 - `backend/google-apps-script.gs`: receiver that saves leads to a Google Sheet and emails you
