@@ -1,7 +1,7 @@
 # Vinyas Interiors - lead collector website
 
 Layout: `public/interior_work_v2/` (one-page site, the ad and SEO page), `public/interior_work_v1/` (original two-page design, not indexed by Google), `public/robots.txt`, `public/sitemap.xml`, `docs/SEM-KEYWORD-PLAN.md` (Google Ads plan), `backend/google-apps-script.gs`.
-Only the `public/` folder is served by Vercel (see `vercel.json`). Live URLs: `https://vinyasinterior.com/interior_work_v1/` and `https://vinyasinterior.com/interior_work_v2/`.
+Only the `public/` folder is served by Vercel (see `vercel.json`). Live URLs: `https://www.vinyasinterior.com/interior_work_v1/` and `https://www.vinyasinterior.com/interior_work_v2/`.
 
 ## 1. Replace the placeholders (5 minutes)
 Run once inside the `public/` folder (edit the values first; the WhatsApp number and the domain are already set). Phone and WhatsApp numbers are never printed on the pages, only the buttons carry them, and the Call and WhatsApp buttons both use +91 9220570863. The email is support@vinyasinterior.com and Instagram is @VinyasInteriors, so no placeholders are left. Works on Mac/Linux; on Windows use find-and-replace in any editor:
@@ -33,7 +33,7 @@ Buying-intent keywords in the title, H1 and every H2 (false ceiling contractor, 
 - Images are labelled as design references (as in your brochure). Keep that wording until you use real project photos.
 
 ## 8. Legal pages (needed for Google Ads and Meta Ads)
-Pages: `/privacy-policy/`, `/terms-and-conditions/`, `/cookie-policy/`, `/disclaimer/`. Use the Privacy Policy URL in Google Ads, Meta Business and any Meta lead form: `https://vinyasinterior.com/privacy-policy/`.
+Pages: `/privacy-policy/`, `/terms-and-conditions/`, `/cookie-policy/`, `/disclaimer/`. Use the Privacy Policy URL in Google Ads, Meta Business and any Meta lead form: `https://www.vinyasinterior.com/privacy-policy/`.
 - They are templates, not legal advice. Have a lawyer check them, and add your full legal business name and registered address in the contact block of each page.
 - The contact block uses the same placeholders as the site (`support@vinyasinterior.com`), so the replace command in section 1 fixes them too.
 - Keep them in step with reality: the policy and cookie table list Google Analytics, Google Ads, Meta Pixel and Microsoft Clarity. If you add another tool (for example a chat widget or call tracking), add it to the policy and the cookie table first.

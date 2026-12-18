@@ -44,11 +44,11 @@ The wizard creates one ad group. Create the other four afterwards in the Ad grou
 
 | # | Ad group name | Final URL | Match types |
 |---|---|---|---|
-| 1 | `GGN | Contractor & Work` | `https://vinyasinterior.com/interior_work_v2/` | Exact and phrase |
-| 2 | `GGN | Cost & Quote` | `https://vinyasinterior.com/interior_work_v2/?svc=cost#cost` | Exact and phrase |
-| 3 | `GGN | Gypsum` | `https://vinyasinterior.com/interior_work_v2/?svc=gypsum` | Phrase |
-| 4 | `GGN | POP` | `https://vinyasinterior.com/interior_work_v2/?svc=pop` | Phrase |
-| 5 | `GGN | Premium localities` | `https://vinyasinterior.com/interior_work_v2/` | Phrase |
+| 1 | `GGN | Contractor & Work` | `https://www.vinyasinterior.com/interior_work_v2/` | Exact and phrase |
+| 2 | `GGN | Cost & Quote` | `https://www.vinyasinterior.com/interior_work_v2/?svc=cost#cost` | Exact and phrase |
+| 3 | `GGN | Gypsum` | `https://www.vinyasinterior.com/interior_work_v2/?svc=gypsum` | Phrase |
+| 4 | `GGN | POP` | `https://www.vinyasinterior.com/interior_work_v2/?svc=pop` | Phrase |
+| 5 | `GGN | Premium localities` | `https://www.vinyasinterior.com/interior_work_v2/` | Phrase |
 
 The `?svc=` part changes the page headline, form and WhatsApp message to match the ad.
 
@@ -156,7 +156,7 @@ Pin the **first three headlines to Position 1** in every ad. Leave all other hea
 
 ### Ad 1: GGN | Contractor & Work
 
-Final URL `https://vinyasinterior.com/interior_work_v2/`   Paths `False-Ceiling` / `Gurgaon`
+Final URL `https://www.vinyasinterior.com/interior_work_v2/`   Paths `False-Ceiling` / `Gurgaon`
 
 Headlines:
 1. False Ceiling in Gurgaon (pin 1)
@@ -183,7 +183,7 @@ Descriptions:
 
 ### Ad 2: GGN | Cost & Quote
 
-Final URL `https://vinyasinterior.com/interior_work_v2/?svc=cost#cost`   Paths `Ceiling-Cost` / `Gurgaon`
+Final URL `https://www.vinyasinterior.com/interior_work_v2/?svc=cost#cost`   Paths `Ceiling-Cost` / `Gurgaon`
 
 Headlines:
 1. False Ceiling Cost Gurgaon (pin 1)
@@ -210,7 +210,7 @@ Descriptions:
 
 ### Ad 3: GGN | Gypsum
 
-Final URL `https://vinyasinterior.com/interior_work_v2/?svc=gypsum`   Paths `Gypsum-Ceiling` / `Gurgaon`
+Final URL `https://www.vinyasinterior.com/interior_work_v2/?svc=gypsum`   Paths `Gypsum-Ceiling` / `Gurgaon`
 
 Headlines:
 1. Gypsum False Ceiling Work (pin 1)
@@ -237,7 +237,7 @@ Descriptions:
 
 ### Ad 4: GGN | POP
 
-Final URL `https://vinyasinterior.com/interior_work_v2/?svc=pop`   Paths `POP-Ceiling` / `Gurgaon`
+Final URL `https://www.vinyasinterior.com/interior_work_v2/?svc=pop`   Paths `POP-Ceiling` / `Gurgaon`
 
 Headlines:
 1. POP False Ceiling Work (pin 1)
@@ -264,7 +264,7 @@ Descriptions:
 
 ### Ad 5: GGN | Premium localities
 
-Final URL `https://vinyasinterior.com/interior_work_v2/`   Paths `False-Ceiling` / `DLF-Golf-Course`
+Final URL `https://www.vinyasinterior.com/interior_work_v2/`   Paths `False-Ceiling` / `DLF-Golf-Course`
 
 Headlines:
 1. DLF False Ceiling Work (pin 1)
@@ -293,7 +293,7 @@ Descriptions:
 
 **Business name:** Vinyas Interiors   **Logo:** `docs/ad-assets/logo-square-1200x1200.png`
 
-**Sitelinks** (add all 8 at campaign level; URLs start with `https://vinyasinterior.com/interior_work_v2/`)
+**Sitelinks** (add all 8 at campaign level; URLs start with `https://www.vinyasinterior.com/interior_work_v2/`)
 
 | Link text | Description 1 | Description 2 | URL ends with |
 |---|---|---|---|

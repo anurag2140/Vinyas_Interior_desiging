@@ -13,7 +13,7 @@ Legal pages (shared by both, noindex, linked from every footer and form):
 
 To make v3 the homepage, point the rewrite in `vercel.json` to `/interior_work_v3/index.html` and remove its noindex tag.
 
-The root URL `/` shows the v2 page directly (a rewrite in `vercel.json`, no redirect). v2's canonical tag points to `https://vinyasinterior.com/`, so Google treats the root as the homepage. `/interior_work_v2/` still works and is used for ad links.
+The root URL `/` shows the v2 page directly (a rewrite in `vercel.json`, no redirect). v2's canonical tag points to `https://www.vinyasinterior.com/`, so Google treats the root as the homepage. `/interior_work_v2/` still works and is used for ad links.
 
 ## Deploy on Vercel
 Framework Preset: Other. Build Command: empty. Output Directory: `public` (already set in `vercel.json`).

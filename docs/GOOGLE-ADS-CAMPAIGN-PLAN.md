@@ -452,7 +452,7 @@ All 48 are in `responsive-search-ads.csv`. Three examples so you can see how one
 
 **Ceiling | Gurgaon | Hire  >  GGN | Contractor & Work**
 
-Final URL: `https://vinyasinterior.com/interior_work_v2/`  |  Paths: `False-Ceiling` / `Gurgaon`
+Final URL: `https://www.vinyasinterior.com/interior_work_v2/`  |  Paths: `False-Ceiling` / `Gurgaon`
 
 | # | Headline | Pin |
 |---|---|---|
@@ -481,7 +481,7 @@ Final URL: `https://vinyasinterior.com/interior_work_v2/`  |  Paths: `False-Ceil
 
 **Ceiling | Delhi | Hire  >  DEL | South Delhi**
 
-Final URL: `https://vinyasinterior.com/interior_work_v2/`  |  Paths: `False-Ceiling` / `Delhi`
+Final URL: `https://www.vinyasinterior.com/interior_work_v2/`  |  Paths: `False-Ceiling` / `Delhi`
 
 | # | Headline | Pin |
 |---|---|---|
@@ -510,7 +510,7 @@ Final URL: `https://vinyasinterior.com/interior_work_v2/`  |  Paths: `False-Ceil
 
 **Ceiling | NCR | Near Me & Design Intent  >  NCR | Design for hall & living room**
 
-Final URL: `https://vinyasinterior.com/interior_work_v2/?svc=living`  |  Paths: `Hall-Ceiling` / `Delhi-NCR`
+Final URL: `https://www.vinyasinterior.com/interior_work_v2/?svc=living`  |  Paths: `Hall-Ceiling` / `Delhi-NCR`
 
 | # | Headline | Pin |
 |---|---|---|

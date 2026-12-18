@@ -7,7 +7,7 @@ The page headline, intro, form and WhatsApp message change to match the ad group
 
 | Ad group | Final URL | Headline the visitor sees |
 |---|---|---|
-| Core: contractor / quote / cost | `https://vinyasinterior.com/interior_work_v2/` or `/interior_work_v2/?svc=cost` | False Ceiling Contractors & Designers / False Ceiling Cost & Quote |
+| Core: contractor / quote / cost | `https://www.vinyasinterior.com/interior_work_v2/` or `/interior_work_v2/?svc=cost` | False Ceiling Contractors & Designers / False Ceiling Cost & Quote |
 | Gypsum | `/interior_work_v2/?svc=gypsum` | Gypsum False Ceiling Contractors |
 | POP | `/interior_work_v2/?svc=pop` | POP False Ceiling Work & Design |
 | Stretch | `/interior_work_v2/?svc=stretch` | Stretch Ceiling Installation |
