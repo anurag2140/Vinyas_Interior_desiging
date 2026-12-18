@@ -12,7 +12,7 @@ const CONFIG = {
   endpoint: '',                     // Google Apps Script / Formspree / Web3Forms URL that receives leads
   extraFields: {},                  // extra fields sent with every lead, e.g. { access_key: 'YOUR_WEB3FORMS_KEY' }
   catalogueUrl: '',                 // e.g. '/interior_work_v2/assets/Vinyas-Signature-Ceilings-Catalogue.pdf' (leave '' to send it on WhatsApp)
-  ga4Id: '',                        // e.g. 'G-XXXXXXXXXX'
+  ga4Id: 'G-VWVV0GDVW2',            // GA4 Measurement ID
   metaPixelId: '',                  // Facebook / Instagram pixel id
   adsId: '',                        // Google Ads conversion id, e.g. 'AW-123456789'
   adsLabels: { lead: '', whatsapp: '', call: '' },  // conversion labels from Google Ads (Goals > Conversions)
