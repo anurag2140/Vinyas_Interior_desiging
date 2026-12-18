@@ -348,5 +348,4 @@ const CONFIG = {
 
   /* ---------- init ---------- */
   mountForms(document); wireContact(); retryPending();
-  $$('[data-year]').forEach(function (n) { n.textContent = new Date().getFullYear(); });
 })();
