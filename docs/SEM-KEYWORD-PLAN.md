@@ -60,7 +60,7 @@ free, diy, how to, tutorial, video, youtube, pdf, images, wallpaper, jobs, vacan
 10. Ceilings for Homes & Offices  (28)
 11. Quote on WhatsApp Today  (23)
 12. Gurgaon & Delhi NCR Ceilings  (28)
-13. 16 False Ceiling Designs  (24)
+13. Ceiling Designs for Every Room  (30)
 14. Lighting & AC Planned In  (24)
 15. Send Room Details, Get Quote  (28)
 
