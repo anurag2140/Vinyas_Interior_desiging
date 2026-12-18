@@ -571,7 +571,7 @@ Expect ad strength of "Good" or "Excellent". Do not chase "Excellent" by adding 
 | Ceiling FAQs | Cost, material and timing | Answers before you ask | `/interior_work_v2/#faq` |
 
 
-**Callouts** (account level): 3D Views Before We Build | Itemised Quotes | Design + Install, One Team | Lighting Planned In | Homes & Commercial Spaces | Gurgaon & Delhi NCR | Quote on WhatsApp | Clean Paint-Ready Finish | Gypsum, POP, Wood, Stretch | AC & Services Coordinated | Site Measurement Done | Cove, Tray & Coffered | Ceiling Plan in 3D | Call or WhatsApp Us | 30-Second Style Quiz | Skilled Install Crew
+**Callouts** (account level): 3D Views Before We Build | Itemised Quotes | Design + Install, 1 Team | Lighting Planned In | Homes & Commercial Spaces | Gurgaon & Delhi NCR | Quote on WhatsApp | Clean Paint-Ready Finish | Gypsum, POP & Stretch | AC & Services Coordinated | Site Measurement Done | Cove, Tray & Coffered | Ceiling Plan in 3D | Call or WhatsApp Us | 30-Second Style Quiz | Skilled Install Crew
 
 **Structured snippets**
 
