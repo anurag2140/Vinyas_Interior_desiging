@@ -9,7 +9,7 @@ const CONFIG = {
   phoneTel: '+919220570863',        // used by every Call button
   phoneDisplay: '+91 92205 70863',  // shown on screen
   whatsapp: '919220570863',         // WhatsApp number, country code first, no + or spaces
-  endpoint: '',                     // Google Apps Script / Formspree / Web3Forms URL that receives leads
+  endpoint: 'https://script.google.com/macros/s/AKfycbyqOQ-ezk4Jl2BZ9sowfuqUKaF_lViO2u68On3rbk0D7qQWGbwchvLuGf3OhOB0kJ1Z/exec',  // Google Apps Script web app that writes leads to the Google Sheet
   extraFields: {},                  // extra fields sent with every lead, e.g. { access_key: 'YOUR_WEB3FORMS_KEY' }
   catalogueUrl: '',                 // e.g. '/interior_work_v2/assets/Vinyas-Signature-Ceilings-Catalogue.pdf' (leave '' to send it on WhatsApp)
   ga4Id: 'G-VWVV0GDVW2',            // GA4 Measurement ID
