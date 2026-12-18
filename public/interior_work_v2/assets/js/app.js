@@ -53,6 +53,8 @@ const CONFIG = {
     params = params || {};
     try { window.dataLayer.push({ event: name, ...params }); } catch (e) { }
     try { if (CONFIG.ga4Id) gtag('event', name, params); } catch (e) { }
+    /* WhatsApp and Call taps also get their own event names, so each can be its own conversion */
+    try { if (CONFIG.ga4Id && name === 'contact_click') gtag('event', params.method === 'whatsapp' ? 'whatsapp_click' : 'call_click', params); } catch (e) { }
     try {
       if (CONFIG.adsId) {
         var lb = name === 'generate_lead' ? CONFIG.adsLabels.lead : (name === 'contact_click' ? (params.method === 'whatsapp' ? CONFIG.adsLabels.whatsapp : CONFIG.adsLabels.call) : '');
